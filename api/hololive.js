@@ -15,7 +15,7 @@ const INCLUDE_REGEX =
 
 // Daftar kata kunci TERLARANG (jika ada kata ini = langsung ditolak)
 const EXCLUDE_REGEX =
-  /\b(teaser|trailer|digest|xfd|short ver|shorts|watchalong|preview)\b|同時視聴|歌枠|告知|ダイジェスト/i;
+  /\b(teaser|trailer|digest|xfd|watchalong|preview)\b|同時視聴|歌枠|告知|ダイジェスト/i;
 
 const isMusicVideo = (title = '') =>
   INCLUDE_REGEX.test(title) && !EXCLUDE_REGEX.test(title);
